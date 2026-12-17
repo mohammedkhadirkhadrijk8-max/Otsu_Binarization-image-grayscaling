@@ -6,4 +6,4 @@ Convert a grayscale image to a binary mask using an automatically selected thres
 
 ## Running the notebook
 
-Run the cells in order in a fresh Python runtime. Upload a sample image as `/content/sun.png` or change the path in the OpenCV loading cell. Compare the thresholded mask against the source.
+Run the cells in order in Colab. Each example generates a sample when its input is absent. To use your own image, upload `sample.png` to the working directory and rerun the notebook.
